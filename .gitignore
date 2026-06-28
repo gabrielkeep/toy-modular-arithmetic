@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+
+.ipynb_checkpoints/
+
+.venv/
+venv/
+env/
+.conda/
+
+.DS_Store
+
+# Generated datasets and cache files. The local Arrow files are large and are
+# intentionally not stored in GitHub.
+data/
+
+# Model checkpoints and other heavy training artifacts.
+*.pt
+*.pth
+*.ckpt
+*.safetensors
